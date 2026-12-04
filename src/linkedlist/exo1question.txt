@@ -1,0 +1,4 @@
+2. Inverser les éléments d'une liste simplement chaînée :
+Un pointeur pour le noeud précédent, un pour le noeud courant et un pour le noeud suivant. En parcourant la liste, on sauvegarde d'abord le noeud suivant, on inverse le pointeur next du noeud courant pour le faire pointer vers le précédent, puis on décale d'un cran les pointeurs prev et current vers l'avant jusqu'à la fin de la liste.
+3. Échanger deux nœuds y et x :
+Pour échanger deux nœuds y et x par leurs références, il faut parcourir la liste depuis la tête pour trouver leurs prédécesseurs. Puis on met à jour leurs pointeurs next pour qu'ils pointent vers l'autre noeud. Enfin, on échange les pointeurs next respectifs des nœuds x et y.
